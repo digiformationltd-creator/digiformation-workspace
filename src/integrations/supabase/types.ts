@@ -22,6 +22,7 @@ export type Database = {
           id: string
           notes: string | null
         }
+        ComputedFields: never
         Insert: {
           company_id?: string | null
           created_at?: string | null
@@ -86,6 +87,7 @@ export type Database = {
           updated_at: string | null
           utr_number: string | null
         }
+        ComputedFields: never
         Insert: {
           ad01_filing_date?: string | null
           ad01_status?: string
@@ -183,6 +185,7 @@ export type Database = {
           new_status: Database["public"]["Enums"]["company_status"] | null
           old_status: Database["public"]["Enums"]["company_status"] | null
         }
+        ComputedFields: never
         Insert: {
           changed_at?: string | null
           changed_by?: string | null
@@ -217,6 +220,7 @@ export type Database = {
           name: string
           verification_status: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
